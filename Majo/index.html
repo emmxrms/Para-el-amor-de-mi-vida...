@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para el amor de mi vida...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="inicio">
+        <div class="decoracion rosa-izquierda">✿</div>
+        <div class="decoracion rosa-derecha">✿</div>
+
+        <header class="encabezado">
+            <h2>Para el amor de mi vida ♡</h2>
+            <span>♥</span>
+        </header>
+
+        <section class="bienvenida">
+
+            <p class="subtitulo">
+                UN LUGAR EN MI CORAZÓN
+            </p>
+
+            <h1>
+                Para el amor<br>
+                de mi vida.
+            </h1>
+
+            <p class="descripcion">
+                He creado este pequeño lugar
+                pensando especialmente en ti.
+            </p>
+
+            <button id="botonSorpresa">
+                Abrir mi regalo ♥
+            </button>
+
+        </section>
+
+        <footer>
+            MADE WITH LOVE
+        </footer>
+        
+        <section class="carta-pantalla" id="cartaPantalla">
+
+    <p class="subtitulo">CON LAS PALABRAS MÁS SINCERAS</p>
+
+    <div class="sobre" id="sobre">
+        <div class="sobre-corazon">♥</div>
+    </div>
+
+    <h2>Una carta para ti...</h2>
+
+    <button id="abrirCarta">
+        Abrir mi carta ♡
+    </button>
+
+    <div class="contenido-carta" id="contenidoCarta">
+
+        <h2>Para ti, mi amor ♡</h2>
+
+        <p>
+            Quiero que sepas lo agradecido que estoy por tenerte en mi vida. No sé si alguna vez te he explicado lo mucho que significa para mí la manera en la que me tratas, pero quiero aprovechar este pequeño espacio para hacerlo.
+        </p>
+
+        <p>
+            Gracias por cada detalle, por tu cariño, por tu paciencia y por esa manera tan bonita que tienes de hacerme sentir especial. Quizá para ti algunas cosas sean pequeñas, pero para mí significan muchísimo.
+        </p>
+
+        <p>
+            Me haces sentir la persona más feliz del mundo. No solamente por los momentos bonitos que compartimos, sino también por la tranquilidad, la alegría y el cariño que me transmites.
+        </p>
+
+        <p>
+            Quiero que nunca dudes de lo importante que eres para mí. Valoro cada instante contigo y espero poder seguir compartiendo muchísimos recuerdos, risas, aventuras y momentos que hagan nuestra historia todavía más especial.
+        </p>
+
+        <p>
+            Si hay algo que quiero que recuerdes siempre, es que me encanta la manera en la que me haces sentir y que estoy muy agradecido de coincidir contigo.
+        </p>
+
+        <p>
+            Te quiero muchoteeee, mi amor. Gracias por ser tan bonita conmigo.
+        </p>
+
+        <p class="firma">
+            De Alejandro, Con todo mi cariño, te amo. ♡
+        </p>
+
+        <div class="corazon-final">♥</div>
+
+        </div>
+
+         </section>
+
+    <section class="recuerdos" id="recuerdos">
+
+    <p class="subtitulo">NUESTROS PEQUEÑOS MOMENTOS</p>
+
+    <h2>Pocos momentos,<br>muchos recuerdos.</h2>
+
+    <p class="texto-recuerdos">
+        Cada fotografía guarda un pedacito
+        de nuestra historia.
+    </p>
+
+    <div class="galeria">
+
+        <div class="foto" onclick="abrirFoto(0)">
+            <img src="imágenes_/majito.jpeg" alt="Nuestro recuerdo 1">
+            <span>Una persona especial ♡</span>
+        </div>
+
+        <div class="foto" onclick="abrirFoto(1)">
+            <img src="imágenes_/majito1.jpeg" alt="Nuestro recuerdo 2">
+            <span>Contigo todo es bonito ♡</span>
+        </div>
+
+        <div class="foto" onclick="abrirFoto(2)">
+            <img src="imágenes_/majito2.jpeg" alt="Nuestro recuerdo 3">
+            <span>Un recuerdo inolvidable ♡</span>
+        </div>
+
+        <div class="foto" onclick="abrirFoto(3)">
+            <img src="imágenes_/majito.jpeg" alt="Nuestro recuerdo 4">
+            <span>Mi persona favorita ♡</span>
+        </div>
+
+    </div>
+
+    <div class="visor" id="visor">
+
+        <button class="cerrar-visor" onclick="cerrarFoto()">×</button>
+
+        <img id="imagenGrande" src="" alt="Recuerdo ampliado">
+
+        <h3 id="tituloFoto"></h3>
+
+        <p id="descripcionFoto"></p>
+
+    </div>
+
+    </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
