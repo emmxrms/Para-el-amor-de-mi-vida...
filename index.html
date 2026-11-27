@@ -42,7 +42,7 @@
         </section>
 
         <footer>
-            MADE WITH LOVE
+            MADE WITH LOVE 
         </footer>
         
         <section class="carta-pantalla" id="cartaPantalla">
@@ -94,7 +94,6 @@
         <div class="corazon-final">♥</div>
 
         </div>
-
          </section>
 
     <section class="recuerdos" id="recuerdos">
@@ -141,10 +140,47 @@
         <h3 id="tituloFoto"></h3>
 
         <p id="descripcionFoto"></p>
+    </div>
+
+     <div class="boton-musica">
+    <button onclick="mostrarMusica()">Nuestra música ♫</button>
+    </section>
+
+</div>
+
+     <section class="seccion-musica" id="musica">
+
+    <h2>Nuestra sección de música ♡</h2>
+    <p class="subtitulo-musica">
+        Cinco canciones que me recuerdan a ti.
+    </p>
+
+    <div class="reproductor">
+
+        <div class="portada-musica">♫</div>
+
+        <h3 id="tituloCancion">Yoko</h3>
+        <p id="artistaCancion">Álvaro Díaz</p>
+
+        <audio id="audioMusica" controls>
+            <source src="musica/yoko.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="controles-musica">
+            <button onclick="reiniciarCancion(-1)">⏮</button>
+            <button onclick="reproducirMusica()">▶ / ⏸</button>
+            <button onclick="cambiarCancion(1)">⏭</button>
+        </div>
+
+        <div id="listaCanciones"></div>
+
+        <p id="dedicatoriaMusica">
+            Una canción especial para ti. ♡
+        </p>
 
     </div>
 
-    </section>
+            </section>
 
     </main>
 
